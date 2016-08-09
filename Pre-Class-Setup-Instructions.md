@@ -1,0 +1,2 @@
+1. Create a free Salesforce developer org: https://developer.salesforce.com/signup
+2. Install Sublime Text 3 and get your new org's code pulled down locally: https://mavensmate.com/Plugins/Sublime_Text/Installation
