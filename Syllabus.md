@@ -1,6 +1,6 @@
 ## Logistics
 * Class Schedule: Mondays, 1-2 pm
-* Dates: Weeks of 10/16 - 11/6
+* Dates: Weeks of 10/23 - 11/13
 * Office Hours: <insert here>
 * Hipchat Room: <insert hipchat room>
 
