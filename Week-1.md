@@ -8,8 +8,8 @@ Technical solution: When a case is created or updated and the type matches a val
 **Create a new custom object table called Case Routing.**
 * Fields Needed
 * Name (auto number)
-* Type (String 255, unique)
-* Queue Name (String 255, unique)
+* Type (Picklist, needs to match Case.Type)
+* Queue Name (String 255)
 
 **Create a case trigger.**
 * Query the Case Routing table you just created.
