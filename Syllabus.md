@@ -1,8 +1,8 @@
 ## Logistics
 * Class Schedule: Mondays, 1-2 pm
 * Dates: Weeks of 10/23 - 11/13
-* Office Hours: <insert here>
-* Hipchat Room: <insert hipchat room>
+* Office Hours: Wednesdays, 12 - 1 pm in the HQ Lower Lobby
+* Hipchat Room: SFDC 101
 
 ## Week 0
 ### Setup 
