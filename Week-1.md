@@ -6,7 +6,7 @@ Requirement: I need cases routed to a queue based on the Type selected on the ca
 Technical solution: When a case is created or updated and the type matches a value in the Case Routing Table, assign the record owner to the Queue.
 
 1: Create a new custom object table called Case Routing.
-1a: Fields Needed
+1: Fields Needed
 1b: Name (auto number)
 1c: Type (String 255, unique)
 1d: Queue Name (String 255, unique)
