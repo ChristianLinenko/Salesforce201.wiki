@@ -18,5 +18,5 @@ Technical solution: When a case is created or updated and the type matches a val
 
 **Developer Requirements**
 * No business logic in trigger (call a helper/utilities class).
-* Has to be unit tested 90% or higher.
+* Has to be unit tested 90% or higher (separate class)
 
