@@ -5,12 +5,13 @@
 Requirement: I need cases routed to a queue based on the Type selected on the case. 
 Technical solution: When a case is created or updated and the type matches a value in the Case Routing Table, assign the record owner to the Queue.
 
-# Create a new custom object table called Case Routing.
+**Create a new custom object table called Case Routing.**
 * Fields Needed
 * Name (auto number)
 * Type (String 255, unique)
 * Queue Name (String 255, unique)
-2. Create a case trigger.
+
+**Create a case trigger.**
 * Query the Case Routing table you just created.
 * Query Queues by developer name based on the info you get from the Case Routing record you just returned.
 * Check the cases from trigger context, and if the record is brand new, or the type has changed, update the OwnerId field to match what's in the Case Routing table.
