@@ -1,6 +1,6 @@
 ## Lecture
-[PPT Deck](https://github.com/ChristianLinenko/Salesforce201/blob/master/Week%201/Lecture%20-%20Week%201.pptx)
-[Source Code](https://github.com/ChristianLinenko/Salesforce201/tree/master/Week%201/src)
+* [PPT Deck](https://github.com/ChristianLinenko/Salesforce201/blob/master/Week%201/Lecture%20-%20Week%201.pptx)
+* [Source Code](https://github.com/ChristianLinenko/Salesforce201/tree/master/Week%201/src)
 
 ## Homework
 Requirement: I need cases routed to a queue based on the Type selected on the case. 
